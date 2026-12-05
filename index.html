@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ali Alkady | Automotive software and data</title>
+<title>Ali Alkady | Software engineering and data</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Ali Alkady, CS and Data Science student at UM-Dearborn building automotive software: ECU test benches, vehicle diagnostics and recall analytics.">
+<meta name="description" content="Ali Alkady, Computer Science and Data Science student at UM-Dearborn building software, data, AI, cloud, and security projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -141,7 +141,7 @@
     padding-bottom: 10px; border-bottom: 2px solid var(--ink); margin-bottom: 0;
   }
 
-  /* Featured automotive projects */
+  /* Featured projects */
   .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 44px 0; border-bottom: 1px solid var(--rule); }
   .feature:last-child { border-bottom: none; }
   .feature h4 { font-stretch: var(--wide); font-weight: 800; font-size: 21px; line-height: 1.15; margin-bottom: 12px; }
@@ -168,7 +168,7 @@
   .term .warn { color: var(--lamp); }
 
   /* Other projects: compact list, not cards */
-  .others { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; margin-top: 56px; }
+  .others { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 40px; margin-top: 56px; }
   .other { padding: 26px 0; border-top: 1px solid var(--rule); }
   .other h4 { font-weight: 700; font-size: 19px; margin-bottom: 6px; }
   .other p { color: var(--steel); font-size: 15.5px; margin-bottom: 12px; }
@@ -220,6 +220,7 @@
 
   @media (max-width: 900px) {
     .hero .wrap, .feature, .about { grid-template-columns: 1fr; gap: 36px; }
+    .others { grid-template-columns: 1fr 1fr; }
     .skills { grid-template-columns: 1fr 1fr; }
     .job { grid-template-columns: 1fr; gap: 8px; }
   }
@@ -258,10 +259,9 @@
     <div>
       <h1 id="hello" aria-label="Welcome to Ali Alkady"><span class="l1" aria-hidden="true">Welcome to</span> <span class="l2" aria-hidden="true">Ali Alkady</span></h1>
       <p class="lede">
-        Computer Science and Data Science student at <strong>UM&#8209;Dearborn</strong>, building software
-        for vehicles: ECU test benches, diagnostics, and recall analytics on real NHTSA data.
-        I'm also studying for my Michigan mechanic certification in automatic transmissions,
-        so I know what the code is controlling.
+        Computer Science and Data Science student at <strong>UM&#8209;Dearborn</strong>. I build
+        projects end to end: machine learning on real public data, backend dashboards, and tools
+        that run and have tests. Open to roles across tech: software engineering, data, AI, cloud, and security.
       </p>
       <div class="actions">
         <a class="btn solid" href="Ali-Alkady-Resume.pdf" target="_blank" rel="noopener">Download resume</a>
@@ -279,10 +279,10 @@
         <table class="pids">
           <thead><tr><th scope="col">Parameter</th><th scope="col" style="text-align:right">Value</th><th scope="col">Unit</th></tr></thead>
           <tbody>
-            <tr><td>Recalls flagged early</td><td class="v">369</td><td class="u">of 1,366</td></tr>
-            <tr><td>Median warning time</td><td class="v">14</td><td class="u">months</td></tr>
+            <tr><td>Projects on GitHub</td><td class="v ok">5</td><td class="u">shipped</td></tr>
             <tr><td>Recall model ROC-AUC</td><td class="v">0.79</td><td class="u">vs 0.57 baseline</td></tr>
-            <tr><td>Automated tests</td><td class="v ok">35</td><td class="u">passing</td></tr>
+            <tr><td>Recalls flagged early</td><td class="v">369</td><td class="u">of 1,366</td></tr>
+            <tr><td>Workout model R²</td><td class="v">0.63</td><td class="u">test set</td></tr>
             <tr><td>Graduation</td><td class="v">2028</td><td class="u">B.S. CS + DS</td></tr>
           </tbody>
         </table>
@@ -295,39 +295,9 @@
 <section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <p class="intro">Each one runs, has tests, and lives on GitHub. The automotive work comes first.</p>
+    <p class="intro">Each one runs end to end and lives on GitHub, with real results instead of screenshots of a slide.</p>
 
-    <h3 class="group">Automotive</h3>
-
-    <article class="feature">
-      <div>
-        <h4>Virtual Transmission ECU Test Bench</h4>
-        <p>
-          A software-in-the-loop test bench for a simulated transmission control module. A Python
-          harness and the TCM talk over a virtual CAN bus, using messages defined in a DBC file, and an
-          automated suite checks shift logic, diagnostics, and fault handling on every push.
-        </p>
-        <ul class="results">
-          <li><span class="num">28</span><span class="what">automated tests, run by GitHub Actions on every commit</span></li>
-          <li><span class="num">P0720</span><span class="what">output speed sensor trouble code set, cleared, and verified</span></li>
-          <li><span class="num">5</span><span class="what">fault types injected: sensor dropout, bad speed, bad throttle, unknown frames, lost communication</span></li>
-        </ul>
-        <p class="stack"><b>Built with</b> Python, python-can, cantools, pytest, GitHub Actions</p>
-        <div class="links">
-          <a href="https://github.com/ali-5505/ecu-test-bench" target="_blank" rel="noopener">Code on GitHub</a>
-        </div>
-      </div>
-<pre class="term" aria-label="Sample output, condensed"><span class="c">$ python tcm_sim.py      # output condensed</span>
-speed=  0 km/h  sensor_ok=1  gear 1
-speed= 25 km/h  sensor_ok=1  gear 2
-speed= 45 km/h  sensor_ok=1  gear 3
-speed= 70 km/h  sensor_ok=1  gear 4
-speed= 95 km/h  sensor_ok=1  gear 5
-<span class="warn">speed= 95 km/h  sensor_ok=0  gear 3  DTC P0720  limp mode</span>
-
-<span class="c">$ pytest -q</span>
-<span class="ok">28 passed in 0.50s</span></pre>
-    </article>
+    <h3 class="group">Machine learning and data</h3>
 
     <article class="feature">
       <div>
@@ -360,15 +330,41 @@ Loading complaints (this is the slow part)
 Done. Open results/report.md</pre>
     </article>
 
-    <div class="others">
-      <h3 class="group">Data, infrastructure, and security</h3>
 
-      <article class="other">
+    <article class="feature">
+      <div>
         <h4>AI Workout Performance Analyzer</h4>
-        <p>Predicts next-session performance from training load, sleep, and recovery. Ridge Regression beat Random Forest (test R² 0.63 vs 0.47), and catching a data leak early is what made the results trustworthy.</p>
-        <p class="stack"><b>Built with</b> Python, Pandas, Scikit-Learn, Excel</p>
-        <div class="links"><a href="https://github.com/ali-5505/ai-workout-performance-analyzer" target="_blank" rel="noopener">Code on GitHub</a></div>
-      </article>
+        <p>
+          A machine learning pipeline that predicts next-session workout performance from training
+          load, sleep, and recovery. It engineers rolling-average and trend features, compares Ridge
+          Regression with Random Forest, and checks them with cross-validation and diagnostic plots
+          instead of trusting one number. An Excel workbook validates the features and summarizes weekly trends.
+        </p>
+        <ul class="results">
+          <li><span class="num">0.63</span><span class="what">test R² for Ridge Regression, vs 0.47 for Random Forest</span></li>
+          <li><span class="num">3.18</span><span class="what">5-fold cross-validated MAE</span></li>
+          <li><span class="num">1 leak</span><span class="what">caught and fixed: same-day features made scores look too good, so the model now uses only prior-day data</span></li>
+        </ul>
+        <p class="stack"><b>Built with</b> Python, Pandas, Scikit-Learn, Matplotlib, Excel</p>
+        <div class="links">
+          <a href="https://github.com/ali-5505/ai-workout-performance-analyzer" target="_blank" rel="noopener">Code on GitHub</a>
+        </div>
+      </div>
+<pre class="term" aria-label="Sample output"><span class="c">$ python train_model.py</span>
+--- Ridge Regression ---
+Test MAE:        3.68
+Test R^2:        0.632
+5-fold CV MAE:   3.18 (+/- 0.33)
+
+--- Random Forest ---
+Test MAE:        4.28
+Test R^2:        0.468
+5-fold CV MAE:   3.82 (+/- 0.42)
+<span class="ok">Saved diagnostic plots -> plots/diagnostics.png</span></pre>
+    </article>
+
+    <div class="others">
+      <h3 class="group">Backend, security, and systems</h3>
 
       <article class="other">
         <h4>Server Monitoring Dashboard</h4>
@@ -419,9 +415,9 @@ Done. Open results/report.md</pre>
     <p class="intro">What I use in the projects above.</p>
     <div class="skills">
       <div><h4>Languages</h4><p>C++, Python, SQL</p></div>
-      <div><h4>Testing and automotive</h4><p>pytest, CAN bus, DBC files, python-can, OBD-II diagnostics and trouble codes</p></div>
-      <div><h4>Data and ML</h4><p>Pandas, NumPy, Scikit-Learn, Matplotlib, SQLite, feature engineering, model evaluation</p></div>
-      <div><h4>Tools</h4><p>Git, GitHub, GitHub Actions, Flask, REST APIs, VS Code, Excel</p></div>
+      <div><h4>Data and ML</h4><p>Pandas, NumPy, Scikit-Learn, Matplotlib, feature engineering, cross-validation, model evaluation</p></div>
+      <div><h4>Backend</h4><p>Flask, REST APIs, SQLite, JSON, background jobs</p></div>
+      <div><h4>Tools</h4><p>Git, GitHub, GitHub Actions, pytest, VS Code, Excel (PivotTables, XLOOKUP)</p></div>
     </div>
   </div>
 </section>
@@ -437,10 +433,10 @@ Done. Open results/report.md</pre>
         University of Michigan-Dearborn, with plans to continue into an MS in AI.
       </p>
       <p>
-        I want to work in <strong>automotive software</strong>. I live in the Detroit area, I'm into cars,
-        and I'm studying for my Michigan mechanic certification in automatic transmissions. That's why
-        my test bench simulates a transmission and my data project looks at recalls: I like problems where
-        I understand both the code and the machine.
+        I'm open to roles across tech: <strong>software engineering, data, AI, cloud, and security</strong>. I like problems tied to the
+        real world, where I understand both the code and the thing it's measuring. Outside of code I'm into
+        cars and studying for my Michigan mechanic certification, which is how I ended up building a model
+        on vehicle recalls.
       </p>
       <p>
         I'd rather ship a smaller project I can explain line by line than a bigger one I can't.
@@ -452,7 +448,7 @@ Done. Open results/report.md</pre>
 <footer class="contact" id="contact">
   <div class="wrap">
     <h2>Let's talk</h2>
-    <p>I'm looking for Summer 2027 internships in automotive software, validation, and data. Email is the fastest way to reach me.</p>
+    <p>I'm looking for Summer 2027 internships anywhere in tech: software engineering, data, AI, cloud, or security. Email is the fastest way to reach me.</p>
     <div class="actions">
       <a class="btn solid" href="mailto:alialiali5505@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/ali-alkady-317692355" target="_blank" rel="noopener">LinkedIn</a>
