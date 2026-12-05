@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ali Alkady | Automotive software and data</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Ali Alkady, CS and Data Science student at UM-Dearborn building automotive software: ECU test benches, vehicle diagnostics and recall analytics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +35,7 @@
     background: var(--paper);
     color: var(--ink);
     font-family: "Archivo", system-ui, sans-serif;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.55;
     -webkit-font-smoothing: antialiased;
     font-variant-numeric: tabular-nums;
@@ -41,7 +44,7 @@
   a { color: inherit; }
   img { max-width: 100%; display: block; }
 
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 28px; }
 
   /* Nav */
   .nav {
@@ -61,13 +64,14 @@
   .nav .resume-link { color: var(--ink); font-weight: 600; }
 
   /* Hero */
-  .hero { padding: 72px 0 80px; border-bottom: 1px solid var(--rule); }
-  .hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+  .hero { padding: 64px 0 72px; border-bottom: 1px solid var(--rule); }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  @media (min-width: 901px) { .pids td { white-space: nowrap; } }
 
   .hero h1 {
     font-stretch: var(--wide);
     font-weight: 900;
-    font-size: clamp(54px, 8.4vw, 104px);
+    font-size: clamp(40px, 5.6vw, 72px);
     line-height: 0.9;
     letter-spacing: -0.02em;
     margin-bottom: 28px;
@@ -80,7 +84,7 @@
     vertical-align: -0.04em; margin-left: 0.04em;
   }
 
-  .hero .lede { font-size: 19px; color: var(--steel); max-width: 34em; margin-bottom: 32px; }
+  .hero .lede { font-size: 17.5px; color: var(--steel); max-width: 34em; margin-bottom: 32px; }
   .hero .lede strong { color: var(--ink); font-weight: 600; }
 
   .actions { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -124,10 +128,10 @@
   .scan-foot { padding: 10px 16px; font-size: 12px; color: var(--screen-dim); border-top: 1px solid #2B3A45; }
 
   /* Sections */
-  section { padding: 88px 0; border-bottom: 1px solid var(--rule); }
+  section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
   section:last-of-type { border-bottom: none; }
   h2 {
-    font-stretch: var(--wide); font-weight: 800; font-size: clamp(30px, 4vw, 42px);
+    font-stretch: var(--wide); font-weight: 800; font-size: clamp(26px, 3.2vw, 34px);
     letter-spacing: -0.01em; line-height: 1.05; margin-bottom: 14px;
   }
   .intro { color: var(--steel); max-width: 40em; margin-bottom: 52px; }
@@ -140,12 +144,12 @@
   /* Featured automotive projects */
   .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 44px 0; border-bottom: 1px solid var(--rule); }
   .feature:last-child { border-bottom: none; }
-  .feature h4 { font-stretch: var(--wide); font-weight: 800; font-size: 25px; line-height: 1.15; margin-bottom: 12px; }
+  .feature h4 { font-stretch: var(--wide); font-weight: 800; font-size: 21px; line-height: 1.15; margin-bottom: 12px; }
   .feature p { color: var(--steel); margin-bottom: 20px; max-width: 36em; }
   .results { list-style: none; margin-bottom: 22px; }
   .results li { display: grid; grid-template-columns: 6.5em 1fr; gap: 14px; padding: 9px 0; border-top: 1px solid var(--rule); align-items: baseline; }
   .results li:last-child { border-bottom: 1px solid var(--rule); }
-  .results .num { font-stretch: var(--wide); font-weight: 800; font-size: 22px; }
+  .results .num { font-stretch: var(--wide); font-weight: 800; font-size: 19px; }
   .results .what { font-size: 15px; color: var(--steel); }
   .stack { font-size: 14px; color: var(--steel); margin-bottom: 16px; }
   .stack b { color: var(--ink); font-weight: 600; }
@@ -174,7 +178,7 @@
   /* Experience */
   .job { display: grid; grid-template-columns: 220px 1fr; gap: 40px; }
   .job .when { color: var(--steel); font-size: 15px; padding-top: 4px; }
-  .job h4 { font-stretch: var(--wide); font-weight: 800; font-size: 22px; margin-bottom: 4px; }
+  .job h4 { font-stretch: var(--wide); font-weight: 800; font-size: 19px; margin-bottom: 4px; }
   .job .where { color: var(--steel); margin-bottom: 16px; }
   .job ul { padding-left: 18px; color: var(--steel); max-width: 40em; }
   .job li { margin-bottom: 8px; }
@@ -252,9 +256,9 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <h1 id="hello" aria-label="Welcome to Ali Alkady"><span class="l1" aria-hidden="true">Welcome to</span><span class="l2" aria-hidden="true">Ali Alkady</span></h1>
+      <h1 id="hello" aria-label="Welcome to Ali Alkady"><span class="l1" aria-hidden="true">Welcome to</span> <span class="l2" aria-hidden="true">Ali Alkady</span></h1>
       <p class="lede">
-        Computer Science and Data Science student at <strong>UM-Dearborn</strong>, building software
+        Computer Science and Data Science student at <strong>UM&#8209;Dearborn</strong>, building software
         for vehicles: ECU test benches, diagnostics, and recall analytics on real NHTSA data.
         I'm also studying for my Michigan mechanic certification in automatic transmissions,
         so I know what the code is controlling.
@@ -495,8 +499,8 @@ Done. Open results/report.md</pre>
     } else {
       cursor.classList.add('blink');
       root.classList.add('typed');
-      // Stop blinking after a few seconds so nothing keeps moving
-      setTimeout(function () { cursor.classList.remove('blink'); }, 4000);
+      // Blink briefly, then remove the cursor
+      setTimeout(function () { cursor.remove(); }, 1500);
     }
   }
   setTimeout(tick, 350);
